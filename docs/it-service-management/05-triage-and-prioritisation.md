@@ -1,4 +1,4 @@
-# 05 — Triage & Prioritisation
+# Jira Service Management – Triage & Prioritisation
 
 ## Objective
 
