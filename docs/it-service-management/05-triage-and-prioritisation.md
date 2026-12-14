@@ -23,6 +23,9 @@ Eight practice tickets were created through the customer portal.
 
 **Classification note:** A Security Incident is generally a specialised type of incident. It was separated in this exercise to practise identifying security-related risks.
 
+<img width="2542" height="1348" alt="image" src="https://github.com/user-attachments/assets/e6096546-c4fd-40d8-bc94-5337144206bd" />
+
+
 ## 2. Ticket Classification
 
 Each ticket was classified according to the nature of the request.
@@ -31,9 +34,12 @@ Each ticket was classified according to the nature of the request.
 - Service Request: A request for a standard IT service, access, or equipment.
 - Security Incident: A suspected or confirmed event that may affect information security.
 
-**Result: 8/8 (100%)**
+<img width="1051" height="555" alt="image" src="https://github.com/user-attachments/assets/b6ae3612-0a65-4267-b39d-288493e1e2f1" />
 
-All eight tickets were classified correctly in the exercise.
+<img width="1052" height="554" alt="image" src="https://github.com/user-attachments/assets/c4466827-224e-4bfd-becc-85e2a6aa61b8" />
+
+<img width="376" height="367" alt="image" src="https://github.com/user-attachments/assets/3470ed0d-abe0-4647-815d-0ad7cf95d873" />
+
 
 ## 3. Impact Assessment
 
@@ -61,8 +67,6 @@ The following four levels were used:
 | ISDL-7 | Minor |
 | ISDL-8 | Minor |
 
-**Result: 6/8 (75%)**
-
 ## 4. Urgency Assessment
 
 Urgency measures how quickly an issue needs to be addressed.
@@ -87,8 +91,6 @@ Urgency measures how quickly an issue needs to be addressed.
 | ISDL-7 | High |
 | ISDL-8 | Low |
 
-**Result: 5/8 (62.5%)**
-
 ## 5. Priority Assessment
 
 Priority was determined by combining Impact and Urgency using the practice matrix below.
@@ -112,8 +114,6 @@ Priority was determined by combining Impact and Urgency using the practice matri
 | ISDL-6 | Minor | Low | Lowest |
 | ISDL-7 | Minor | High | High |
 | ISDL-8 | Minor | Low | Lowest |
-
-**Result: 7/8 (87.5%)**
 
 Note: This matrix is a learning model. Actual organisations may use different priority matrices, SLAs, and security escalation rules.
 
@@ -160,14 +160,6 @@ Through this exercise, I practised the following Help Desk skills:
 5. **Business Impact Analysis** — Considering the operational consequences of IT disruptions.
 6. **Security Risk Awareness** — Recognising suspicious emails as potential security threats.
 7. **Jira Service Management** — Updating and verifying ticket priorities.
-
-## 9. Screenshots
-
-### Priority Update
-
-Evidence of updating a ticket's priority in Jira Service Management.
-
-![ISDL-2 Priority Update](screenshots/05-priority-update.png)
 
 ## Conclusion
 
